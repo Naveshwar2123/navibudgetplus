@@ -1,0 +1,65 @@
+/* Action Panel Styles */
+.action-panel {
+    padding: var(--spacing-lg);
+}
+
+.panel-title {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-md);
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+}
+
+.action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.action-btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: var(--shadow-md);
+}
+
+.action-btn.action-negative:hover {
+    border-color: var(--color-negative);
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.action-btn.action-positive:hover {
+    border-color: var(--color-positive);
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.action-btn.action-primary:hover {
+    border-color: var(--color-primary);
+    background: rgba(0, 212, 170, 0.1);
+}
+
+.action-btn.action-warning:hover {
+    border-color: var(--color-warning);
+    background: rgba(245, 158, 11, 0.1);
+}
+
+.action-icon {
+    font-size: 1.5rem;
+}
+
+.action-label {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--text-secondary);
+}

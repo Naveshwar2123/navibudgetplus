@@ -1,0 +1,147 @@
+/* Chart Styles */
+.chart-card {
+    padding: var(--spacing-lg);
+}
+
+.chart-card h3 {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-md);
+}
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-md);
+}
+
+.chart-header h3 {
+    margin: 0;
+}
+
+.chart-subtitle {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}
+
+.chart-empty {
+    text-align: center;
+    color: var(--text-muted);
+    padding: var(--spacing-2xl);
+    font-size: var(--font-size-sm);
+}
+
+.chart-container {
+    width: 100%;
+}
+
+.pie-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Tooltip */
+.chart-tooltip {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-md);
+}
+
+.tooltip-label {
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.tooltip-value {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.tooltip-percent {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}
+
+.tooltip-invested {
+    color: #3b82f6;
+    font-size: var(--font-size-sm);
+}
+
+.tooltip-returns {
+    color: var(--color-positive);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+/* Chart Summary */
+.chart-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--border-secondary);
+}
+
+.summary-stat {
+    text-align: center;
+}
+
+.summary-stat .stat-label {
+    display: block;
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-xs);
+}
+
+.summary-stat .stat-value {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+}
+
+.stat-value.invested {
+    color: #3b82f6;
+}
+
+.stat-value.projected {
+    color: var(--text-primary);
+}
+
+.stat-value.returns {
+    color: var(--color-positive);
+}
+
+/* Recharts Legend Override */
+.recharts-legend-wrapper {
+    font-size: var(--font-size-sm);
+}
+
+.recharts-legend-item-text {
+    color: var(--text-secondary) !important;
+}
+
+@media (max-width: 768px) {
+    .chart-summary {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+
+    .summary-stat {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: var(--spacing-sm);
+        background: var(--bg-tertiary);
+        border-radius: var(--radius-md);
+    }
+
+    .summary-stat .stat-label {
+        margin: 0;
+    }
+}

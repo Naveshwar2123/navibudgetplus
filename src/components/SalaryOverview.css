@@ -1,0 +1,138 @@
+/* Salary Overview Styles */
+.salary-overview {
+    background: linear-gradient(135deg, #1a2f4a 0%, #0d1a2d 100%);
+    border: 1px solid rgba(0, 212, 170, 0.2);
+}
+
+.salary-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.user-greeting {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.greeting-text {
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+}
+
+.user-name {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.salary-type-badge {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background: rgba(0, 212, 170, 0.15);
+    color: var(--color-primary);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+}
+
+.salary-main {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.salary-divider {
+    width: 1px;
+    height: 48px;
+    background: var(--border-primary);
+}
+
+.salary-amount,
+.available-balance {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.amount-label,
+.balance-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+}
+
+.amount-value {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.balance-value {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+}
+
+.balance-value.positive {
+    color: var(--color-positive);
+}
+
+.balance-value.negative {
+    color: var(--color-negative);
+}
+
+.salary-usage {
+    margin-bottom: var(--spacing-lg);
+}
+
+.usage-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--font-size-sm);
+    color: var(--text-tertiary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.usage-percentage {
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.salary-quick-stats {
+    display: flex;
+    gap: var(--spacing-lg);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--border-secondary);
+}
+
+.quick-stat {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex: 1;
+}
+
+.stat-icon {
+    font-size: 1.5rem;
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-info .stat-value {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+}
+
+.stat-info .stat-value.negative {
+    color: var(--color-negative-light);
+}
+
+.stat-info .stat-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
